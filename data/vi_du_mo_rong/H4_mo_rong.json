@@ -1,0 +1,100 @@
+{
+  "v_mo_rong": [
+    {
+      "MaCH": "CH1",
+      "CauHoi": "Bác ra đi tìm đường cứu nước từ cảng nào?",
+      "TuKhoa": "ra di/xuat phat/roi/cuu nuoc; cang/ben/nha rong",
+      "MaTL": "C-HV-002"
+    },
+    {
+      "MaCH": "CH1",
+      "CauHoi": "Bác ra đi tìm đường cứu nước từ cảng nào?",
+      "TuKhoa": "ra di/xuat phat/roi/cuu nuoc; cang/ben/nha rong",
+      "MaTL": "A-TR-001"
+    },
+    {
+      "MaCH": "CH2",
+      "CauHoi": "Cha của Bác là ai?",
+      "TuKhoa": "cha/bo/ba/than sinh; cua bac/bac ho/bac la ai/bac ten",
+      "MaTL": "B-TR-001"
+    },
+    {
+      "MaCH": "CH3",
+      "CauHoi": "Bác đọc Tuyên ngôn Độc lập ở đâu?",
+      "TuKhoa": "tuyen ngon/doc lap/quoc khanh/2 9; o dau/noi nao/quang truong/ngay nao",
+      "MaTL": "A-TR-005"
+    },
+    {
+      "MaCH": "CH3",
+      "CauHoi": "Bác đọc Tuyên ngôn Độc lập ở đâu?",
+      "TuKhoa": "tuyen ngon/doc lap/quoc khanh/2 9; o dau/noi nao/quang truong/ngay nao",
+      "MaTL": "B-VB-009"
+    },
+    {
+      "MaCH": "CH4",
+      "CauHoi": "Mẹ của Bác là ai?",
+      "TuKhoa": "me/ma/than mau; cua bac/bac ho/bac la ai/bac ten",
+      "MaTL": "B-TR-002"
+    },
+    {
+      "MaCH": "CH5",
+      "CauHoi": "Bác ra đi trên con tàu nào?",
+      "TuKhoa": "ra di/xuat phat/bac di; tau/con tau",
+      "MaTL": "B-TR-006"
+    },
+    {
+      "MaCH": "CH6",
+      "CauHoi": "Đảng Cộng sản Việt Nam ra đời khi nào?",
+      "TuKhoa": "dang/cong san; thanh lap/sang lap/ra doi/hop nhat/3 2",
+      "MaTL": "B-VB-018"
+    },
+    {
+      "MaCH": "CH6",
+      "CauHoi": "Đảng Cộng sản Việt Nam ra đời khi nào?",
+      "TuKhoa": "dang/cong san; thanh lap/sang lap/ra doi/hop nhat/3 2",
+      "MaTL": "B-TR-008"
+    },
+    {
+      "MaCH": "CH6",
+      "CauHoi": "Đảng Cộng sản Việt Nam ra đời khi nào?",
+      "TuKhoa": "dang/cong san; thanh lap/sang lap/ra doi/hop nhat/3 2",
+      "MaTL": "B-VB-017"
+    },
+    {
+      "MaCH": "CH6",
+      "CauHoi": "Đảng Cộng sản Việt Nam ra đời khi nào?",
+      "TuKhoa": "dang/cong san; thanh lap/sang lap/ra doi/hop nhat/3 2",
+      "MaTL": "B-VB-007"
+    },
+    {
+      "MaCH": "CH7",
+      "CauHoi": "Trong Di chúc, Bác dặn điều gì?",
+      "TuKhoa": "di chuc/loi dan; dan/viet gi/noi gi/dieu gi",
+      "MaTL": "B-VB-011"
+    },
+    {
+      "MaCH": "CH8",
+      "CauHoi": "Nơi ở của Bác là chỗ nào?",
+      "TuKhoa": "nha san/nha cua bac/noi o/bac song/bac o; o dau/cho nao/the nao/mo hinh",
+      "MaTL": "C-HV-003"
+    },
+    {
+      "MaCH": "CH9",
+      "CauHoi": "Bác ra đi tìm đường cứu nước năm nào?",
+      "TuKhoa": "ra di/cuu nuoc/roi to quoc; nam nao/khi nao/luc nao",
+      "MaTL": "B-VB-015"
+    },
+    {
+      "MaCH": "CH9",
+      "CauHoi": "Bác ra đi tìm đường cứu nước năm nào?",
+      "TuKhoa": "ra di/cuu nuoc/roi to quoc; nam nao/khi nao/luc nao",
+      "MaTL": "B-TR-006"
+    },
+    {
+      "MaCH": "CH10",
+      "CauHoi": "Bác nói gì về đạo đức, giáo dục?",
+      "TuKhoa": "dao duc/giao duc/tu tuong; bac/ho chi minh",
+      "MaTL": "D-VB-007"
+    }
+  ]
+}

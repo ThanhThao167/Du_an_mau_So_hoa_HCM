@@ -1,0 +1,2 @@
+Ảnh tư liệu của nhóm để ở đây. Tên ảnh là mã tư liệu, đuôi .jpg viết thường, ví dụ C-HV-002.jpg. Mỗi ảnh dưới 1 MB, không có mặt người.
+Đặt thêm ảnh anh_bac.jpg vào đây thì trang chạy không cần mạng.

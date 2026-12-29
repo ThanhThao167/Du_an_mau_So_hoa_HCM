@@ -1,0 +1,124 @@
+{
+  "v_mo_rong": [
+    {
+      "MaTK": "TK1",
+      "TuKhoa": "Cảng Nhà Rồng",
+      "DongNghia": "ben nha rong/ben cang sai gon/ben cang/nha rong",
+      "MaTL": "C-HV-002"
+    },
+    {
+      "MaTK": "TK1",
+      "TuKhoa": "Cảng Nhà Rồng",
+      "DongNghia": "ben nha rong/ben cang sai gon/ben cang/nha rong",
+      "MaTL": "A-TR-001"
+    },
+    {
+      "MaTK": "TK2",
+      "TuKhoa": "Cha mẹ của Bác",
+      "DongNghia": "bo me bac/than sinh/cha bac/cha cua bac/bo cua bac/me cua bac/gia dinh",
+      "MaTL": "B-TR-001"
+    },
+    {
+      "MaTK": "TK2",
+      "TuKhoa": "Cha mẹ của Bác",
+      "DongNghia": "bo me bac/than sinh/cha bac/cha cua bac/bo cua bac/me cua bac/gia dinh",
+      "MaTL": "B-TR-002"
+    },
+    {
+      "MaTK": "TK3",
+      "TuKhoa": "Tuyên ngôn Độc lập",
+      "DongNghia": "ngay 2 9/quoc khanh/2 9/tuyen ngon/ngay doc lap",
+      "MaTL": "A-TR-005"
+    },
+    {
+      "MaTK": "TK3",
+      "TuKhoa": "Tuyên ngôn Độc lập",
+      "DongNghia": "ngay 2 9/quoc khanh/2 9/tuyen ngon/ngay doc lap",
+      "MaTL": "B-VB-009"
+    },
+    {
+      "MaTK": "TK4",
+      "TuKhoa": "Con tàu ra đi",
+      "DongNghia": "con tau/tau latouche/tau bien",
+      "MaTL": "B-TR-006"
+    },
+    {
+      "MaTK": "TK5",
+      "TuKhoa": "Thành lập Đảng",
+      "DongNghia": "3 2/3 thang 2/sang lap dang/hop nhat",
+      "MaTL": "B-TR-008"
+    },
+    {
+      "MaTK": "TK5",
+      "TuKhoa": "Thành lập Đảng",
+      "DongNghia": "3 2/3 thang 2/sang lap dang/hop nhat",
+      "MaTL": "B-VB-007"
+    },
+    {
+      "MaTK": "TK5",
+      "TuKhoa": "Thành lập Đảng",
+      "DongNghia": "3 2/3 thang 2/sang lap dang/hop nhat",
+      "MaTL": "B-VB-016"
+    },
+    {
+      "MaTK": "TK5",
+      "TuKhoa": "Thành lập Đảng",
+      "DongNghia": "3 2/3 thang 2/sang lap dang/hop nhat",
+      "MaTL": "B-VB-017"
+    },
+    {
+      "MaTK": "TK5",
+      "TuKhoa": "Thành lập Đảng",
+      "DongNghia": "3 2/3 thang 2/sang lap dang/hop nhat",
+      "MaTL": "B-VB-018"
+    },
+    {
+      "MaTK": "TK6",
+      "TuKhoa": "Di chúc",
+      "DongNghia": "loi dan/bac dan/truoc luc di xa",
+      "MaTL": "B-VB-011"
+    },
+    {
+      "MaTK": "TK7",
+      "TuKhoa": "Nhà sàn",
+      "DongNghia": "noi o cua bac/nha cua bac/bac o dau",
+      "MaTL": "C-HV-003"
+    },
+    {
+      "MaTK": "TK8",
+      "TuKhoa": "Đạo đức Hồ Chí Minh",
+      "DongNghia": "dao duc/giao duc/hoc tap bac",
+      "MaTL": "D-VB-007"
+    },
+    {
+      "MaTK": "TK9",
+      "TuKhoa": "Tìm đường cứu nước",
+      "DongNghia": "cuu nuoc/ra di/1911/nguyen tat thanh",
+      "MaTL": "B-VB-015"
+    },
+    {
+      "MaTK": "TK9",
+      "TuKhoa": "Tìm đường cứu nước",
+      "DongNghia": "cuu nuoc/ra di/1911/nguyen tat thanh",
+      "MaTL": "B-TR-006"
+    },
+    {
+      "MaTK": "TK9",
+      "TuKhoa": "Tìm đường cứu nước",
+      "DongNghia": "cuu nuoc/ra di/1911/nguyen tat thanh",
+      "MaTL": "C-HV-002"
+    },
+    {
+      "MaTK": "TK10",
+      "TuKhoa": "Nguyễn Ái Quốc",
+      "DongNghia": "ten cua bac/ten that/hoat dong o nuoc ngoai",
+      "MaTL": "A-TR-002"
+    },
+    {
+      "MaTK": "TK10",
+      "TuKhoa": "Nguyễn Ái Quốc",
+      "DongNghia": "ten cua bac/ten that/hoat dong o nuoc ngoai",
+      "MaTL": "B-VB-015"
+    }
+  ]
+}

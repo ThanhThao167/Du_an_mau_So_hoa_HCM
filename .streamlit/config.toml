@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#B71C1C"
+backgroundColor = "#FFFDF8"
+secondaryBackgroundColor = "#FBF1E1"
+textColor = "#2B1B17"
+font = "'Be Vietnam Pro':https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+baseRadius = "medium"
+
+[server]
+headless = true
