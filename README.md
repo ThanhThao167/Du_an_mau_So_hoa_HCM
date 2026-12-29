@@ -3,7 +3,7 @@
 Web mẫu cho dự án STEM Tin học 11 *“Số hóa Không gian văn hóa Hồ Chí Minh”*, Trường THPT Marie Curie, TP. Hồ Chí Minh.
 Nhóm em chép web này về, thay dữ liệu và tên, làm thêm một trang riêng là có web của nhóm.
 
-**Web chạy thử:** https://………………………….streamlit.app  *(GV điền sau khi đưa lên Streamlit)*
+**Web chạy thử (dự án mẫu của GV):** https://duanmausohoahcm-fq3enhwasbfrjjhqnuaxqj.streamlit.app/
 
 ```
 Tệp Excel → CSDL trong HeidiSQL → 2 tệp JSON trong thư mục data → kho GitHub của nhóm → Streamlit → điện thoại
